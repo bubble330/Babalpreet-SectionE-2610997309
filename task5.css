@@ -1,0 +1,17 @@
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: navy;
+  padding: 15px;
+}
+
+a {
+  color: white;
+}
+
+a:hover {
+  color: yellow;
+}
