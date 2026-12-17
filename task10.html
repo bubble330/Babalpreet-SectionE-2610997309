@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="task10.css">
+
+</head>
+<body>
+<script src="task10.js"></script>
+<div class="box">
+<h2>Student Academic Performance Dashboard</h2>
+
+Name: <input type="text" id="name"><br><br>
+ID: <input type="number" id="id"><br><br>
+
+Course:
+<select>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Com</option>
+</select><br><br>
+
+Gender:
+<input type="radio" name="g">Male
+<input type="radio" name="g">Female<br><br>
+
+Subjects: English, Maths, Computer<br><br>
+
+English: <input type="number" id="m1"><br><br>
+Maths: <input type="number" id="m2"><br><br>
+Computer: <input type="number" id="m3"><br><br>
+
+<button onclick="calculate()">Calculate</button>
+
+<p id="result"></p>
+</div>
+
+</body>
+</html>
