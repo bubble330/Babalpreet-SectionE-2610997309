@@ -1,0 +1,27 @@
+h1 {
+font: bold 30px Arial;
+color: darkblue;
+text-transform: uppercase;
+}
+h3 {
+font-size: 20px;
+font-style: italic;
+letter-spacing: 2px;
+}
+p {
+font: 16px Georgia;
+line-height: 1.8;
+text-align: justify;
+}
+a { text-decoration: underline; }
+.profile {
+border: 2px solid black;
+margin: 20px;
+padding: 25px;
+}
+.details { border: 1px dashed gray; }
+h2 {
+text-align: center;
+text-transform: capitalize;
+color: darkgreen;
+}
