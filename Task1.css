@@ -1,0 +1,21 @@
+* {
+    background-color: grey;
+    }
+    
+p {
+    color: darkgreen;
+    }
+
+.student {
+        background-color: lightyellow;
+        }
+#heading {
+        color: darkblue;
+        }
+h1, p {
+        color: brown;
+        }
+
+p {
+    color: darkgreen;
+     }
